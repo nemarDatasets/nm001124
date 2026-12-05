@@ -27,5 +27,6 @@
     "The experiment received approval from UESTC Ethics Committee (Ethics approval number: 1061420210617002), and all procedures were conducted in accordance with the Helsinki Declaration. Furthermore, consent for data publication was obtained from all participants."
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001124"
 }
