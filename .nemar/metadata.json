@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Shaofei Ying": {
+      "orcid": "0000-0002-6679-3942"
+    },
+    "Junze Fu": {},
+    "Lin Wang": {},
+    "Haokai Zhang": {},
+    "Yue Yu": {},
+    "Hongqiong Wang": {},
+    "Jiaxin Xie": {},
+    "Tiejun Liu": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/GX36M",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05202-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001124",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001124",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A Continuous Multi-night EEG Sleep Database",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.88 GB (59 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A multi-night polysomnography-style EEG sleep database of 20 healthy adults recorded over three consecutive nights, totaling 58 nights and about 513 hours. Sleep stages were scored by three independent physician experts following AASM criteria in 30 s epochs. The BIDS conversion keeps the signals identical to the upstream release and is intended for studying sleep structure and its night-to-night similarity.",
+  "methods_description": "Whole-night recordings were acquired with five EEG channels (F4-A1, C4-A1, FT8-A1, O2-A1, P4-A1), two EOG channels and one chin EMG channel, at 500 Hz. The data providers applied a 0.3-40 Hz band-pass filter before EDF export. Three experts scored sleep stages in 30 s epochs using AASM criteria.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "multi-night recording"
+    },
+    {
+      "term": "healthy adults"
+    }
+  ],
+  "source_hash": "f9e86b5658cf578a3ec673428a6eba409fef031a00494dd7c47ffda608fd5e82"
+}
