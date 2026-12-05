@@ -1,0 +1,14 @@
+{
+  "onset": {
+    "Description": "Start of the scored sleep-stage segment (seconds from recording start; upstream start time)"
+  },
+  "duration": {
+    "Description": "End minus start of the upstream segment (seconds)"
+  },
+  "trial_type": {
+    "Description": "Sleep stage as written upstream: Wake, NREM1, NREM2, NREM3 or REM (AASM, 30 s epochs, consecutive equal epochs merged)"
+  },
+  "annotator": {
+    "Description": "Upstream scorer: Expert1, Expert2 or Expert3 (three physician experts from different sleep centres)"
+  }
+}

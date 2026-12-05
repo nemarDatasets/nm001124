@@ -1,0 +1,16 @@
+{
+  "participant_id": {
+    "Description": "Upstream participant folder SLPxxx"
+  },
+  "sex": {
+    "Description": "Upstream 'Sex' (Details information for subjects by Expert1.xlsx)",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "age": {
+    "Description": "Upstream 'Age' in years",
+    "Units": "year"
+  }
+}

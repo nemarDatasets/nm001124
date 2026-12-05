@@ -1,0 +1,31 @@
+{
+  "Name": "A Continuous Multi-night EEG Sleep Database",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Shaofei Ying",
+    "Junze Fu",
+    "Lin Wang",
+    "Haokai Zhang",
+    "Yue Yu",
+    "Hongqiong Wang",
+    "Jiaxin Xie",
+    "Tiejun Liu"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/OSF.IO/GX36M",
+      "URL": "https://osf.io/gx36m/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-05202-6",
+    "https://osf.io/gx36m/"
+  ],
+  "EthicsApprovals": [
+    "The experiment received approval from UESTC Ethics Committee (Ethics approval number: 1061420210617002), and all procedures were conducted in accordance with the Helsinki Declaration. Furthermore, consent for data publication was obtained from all participants."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
